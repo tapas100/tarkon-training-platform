@@ -1,0 +1,1 @@
+"""tarkon-training-platform"""
